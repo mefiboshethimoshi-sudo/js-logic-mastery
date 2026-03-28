@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Inventory System</title>
+</head>
+<body>
+
+  <h2>📦 Product Inventory System</h2>
+
+  <!-- 📌 Add Product Form -->
+  <input type="text" id="name" placeholder="Product name">
+  <input type="number" id="price" placeholder="Price">
+  <input type="text" id="category" placeholder="Category">
+
+  <select id="inStock">
+    <option value="true">In Stock</option>
+    <option value="false">Out of Stock</option>
+  </select>
+
+  <button id="addBtn">Add Product</button>
+
+  <br><br>
+
+  <!-- 📌 Search -->
+  <input type="text" id="search" placeholder="Search product...">
+
+  <br><br>
+
+  <!-- 📌 Sort -->
+  <select id="sortPrice">
+    <option value="default">Sort by Price</option>
+    <option value="lowHigh">Low → High</option>
+    <option value="highLow">High → Low</option>
+  </select>
+
+  <br><br>
+
+  <!-- 📌 Category Filters -->
+  <button onclick="filterByCategory('All')">All</button>
+  <button onclick="filterByCategory('Electronics')">Electronics</button>
+  <button onclick="filterByCategory('Clothing')">Clothing</button>
+  <button onclick="filterByCategory('Food')">Food</button>
+
+  <br><br>
+
+  <!-- 📌 Stock Filter -->
+  <label>
+    <input type="checkbox" id="stockFilter">
+    Show only In Stock
+  </label>
+
+  <h3>Product List</h3>
+  <ul id="productList"></ul>
+
+  <h3 id="totalValue"></h3>
+
+  <script src="quest10-quiz-app.js"></script>
+
+</body>
+</html>
